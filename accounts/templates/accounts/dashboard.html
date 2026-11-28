@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+</head>
+<body>
+
+    <h1>Welcome to Internship Management System</h1>
+
+    <h2>Hello, {{ request.user.username }}!</h2>
+
+    <p>Your role: {{ request.user.role }}</p>
+
+    <h3>Student Dashboard</h3>
+
+    <p>Welcome to your student dashboard.</p>
+
+    <form method="POST" action="{% url 'logout' %}">
+        {% csrf_token %}
+        <button type="submit">Logout</button>
+    </form>
+
+</body>
+</html>
